@@ -1,0 +1,47 @@
+#myNav {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.fa-shopping-cart {
+  font-size: 28px;
+  color: #4b5674;
+}
+
+.navbar-brand {
+  font-family: 'montserrat', sans-serif !important;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.navbar {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.cart-icon {
+  /* border: 1px solid #000; */
+  position: relative;
+  margin: 15px 0px;
+}
+
+.cart-icon span {
+  /* border: 1px solid #000; */
+  height: 20px;
+  width: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: red;
+  color: white;
+  border-radius: 50%;
+  border: none;
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  font-size: 12px;
+  font-weight: 700;
+}
